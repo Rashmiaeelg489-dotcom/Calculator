@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(39, 39, 148);
+      background:linear-gradient(rgb(120, 3, 198),rgb(194, 29, 125)) 
+}
+.main{
+    margin: 100px;
+    height: 600px;
+    width: 400px;
+    background-color: #030e07;
+    border-radius: 25px;
+    border: none;
+  
+}
+
+.display input{
+    margin: 50px;
+    height: 80px;
+    width: 300px;
+    border-radius: 20px;
+    border: none;
+    font-size: 40px;
+    text-align: right;
+     background-color: rgb(222, 219, 214);
+}
+
+.btn input{
+    margin: 10px;
+    height: 60px;
+    width: 70px;
+    border-radius: 20px;
+    font-size: 40px;
+}
+
+.btn1 input{
+      margin: 10px;
+    height: 60px;
+    width: 200px;
+    border-radius: 20px;
+    font-size: 50px;
+}
